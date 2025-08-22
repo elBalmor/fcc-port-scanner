@@ -1,0 +1,6 @@
+tasks:
+  - name: Run
+    init: |
+      pip3 install -r requirements.txt || true
+    command: |
+      python3 main.py
